@@ -1,18 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="8bf9e19b-e595-46de-a5b1-08df0cfc4ffa" name="Changes" comment="" />
+    <list default="true" id="8bf9e19b-e595-46de-a5b1-08df0cfc4ffa" name="Changes" comment="initial commit">
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/reports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/courseworkskypro-1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/courseworkskypro-1.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="develop" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0003884455983383" />
+      <entry key="MS500" value="1.2165981694306423" />
+      <entry key="S2" value="1.9971248883235138" />
+      <entry key="S5" value="2.7165585324852377" />
+      <entry key="S10" value="3.370676112314998" />
+      <entry key="S30" value="4.294708584832475" />
+      <entry key="S60" value="4.854886253996277" />
+      <entry key="M2" value="5.506569173352692" />
+      <entry key="M5" value="6.240050308620825" />
+      <entry key="M10" value="6.585113396979196" />
+      <entry key="M15" value="6.715086055895686" />
+      <entry key="M30" value="6.925708151930448" />
+      <entry key="H1" value="8.52016809965593" />
+      <entry key="H2" value="14.433476193376412" />
+      <entry key="H4" value="23.15168096053675" />
+      <entry key="D1" value="37.770381472484694" />
+      <entry key="W1" value="41.36196298740997" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.3969679131943804E-80" />
+      <entry key="MS500" value="1.2770805450375072E-16" />
+      <entry key="S2" value="1.0632256538826961E-4" />
+      <entry key="S5" value="0.02653021184396338" />
+      <entry key="S10" value="0.19018610533317917" />
+      <entry key="S30" value="0.9789603595974135" />
+      <entry key="S60" value="1.7452403735060085" />
+      <entry key="M2" value="2.5225824892619038" />
+      <entry key="M5" value="3.281793560241531" />
+      <entry key="M10" value="3.6142814495902336" />
+      <entry key="M15" value="3.736446987829975" />
+      <entry key="M30" value="3.8648859464548933" />
+      <entry key="H1" value="3.9315823995232226" />
+      <entry key="H2" value="3.9655726845573036" />
+      <entry key="H4" value="3.9827312856892285" />
+      <entry key="D1" value="3.9971141975928166" />
+      <entry key="W1" value="3.9995875538700854" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.973027569289931" />
+      <entry key="MS500" value="1.2040589258652499" />
+      <entry key="S2" value="1.9305554637570699" />
+      <entry key="S5" value="2.682591321479122" />
+      <entry key="S10" value="3.5124206878949638" />
+      <entry key="S30" value="5.2390643815093885" />
+      <entry key="S60" value="6.571905772273956" />
+      <entry key="M2" value="8.00801596803206" />
+      <entry key="M5" value="9.51023300130379" />
+      <entry key="M10" value="10.192853058345507" />
+      <entry key="M15" value="10.446987792530159" />
+      <entry key="M30" value="10.788223594651843" />
+      <entry key="H1" value="12.450538042828754" />
+      <entry key="H2" value="18.39843293192463" />
+      <entry key="H4" value="27.134100263749104" />
+      <entry key="D1" value="41.76744278220589" />
+      <entry key="W1" value="45.361542957023346" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1,
@@ -26,16 +111,38 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "feature/prep__wspace",
+    "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "python.external.tools.group.settings",
     "to.speed.mode.migration.done": "true"
+  },
+  "keyToStringList": {
+    "ChangesTree.GroupingKeys": [
+      "directory",
+      "repository"
+    ]
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\mzabr\PycharmProjects\CourseworkSkyPro_1\src" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -51,9 +158,33 @@
       <option name="presentableId" value="Default" />
       <updated>1785990232250</updated>
     </task>
+    <task id="LOCAL-00001" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1785990400212</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1785990400212</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
 </project>
