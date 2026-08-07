@@ -1,3 +1,6 @@
+from functools import wraps
+from typing import Optional
+
 import pandas as pd
 
 from src.utils import setup_logger
@@ -8,40 +11,71 @@ MODULE_NAME = "utils"
 logger_reports = setup_logger(MODULE_NAME, LOG_FILE_NAME)
 
 
-def get_transactions_from_xlsx(excel_file: str) -> list[dict]:
-    """Returns a list of transactions from an xlsx file."""
+def spending_by_category(transactions: pd.DataFrame, category: str, date: Optional[str] = None) -> pd.DataFrame:
+    """ Функция принимает на вход:
+
+        датафрейм с транзакциями,
+        название категории,
+        опциональную дату.
+        Если дата не передана, то берется текущая дата.
+
+        Функция возвращает траты по заданной категории за последние три месяца (от переданной даты)."""
+    logger_reports.info(f"Вызов функции spending_by_category с аргументом: {transactions}, {category}, {date}")
+
+    pass
+
+
+def get_transactions_from_xlsx(excel_file: str) -> pd.DataFrame:
+    """Возвращает DataFrame с транзакциями из xlsx-файла."""
+
     logger_reports.info(f"Вызов функции get_transactions_from_exls с аргументом: {excel_file}")
-
-    # внимание s
-    transactions: list[dict] = []
     try:
-        # only xlsx
-        excel_data = pd.read_excel(excel_file, engine="openpyxl")
+        dataframe = pd.read_excel(excel_file, engine="openpyxl")
 
-        # Проверка на пустой DataFrame
-        if excel_data.empty:
+        if dataframe.empty:
             logger_reports.warning(f"Файл {excel_file} пуст или не содержит данных")
-            return transactions
 
-        for index, row in excel_data.iterrows():
-            # Внимание нет s
-            transaction: dict = {}
-            for column in excel_data.columns:
-                value = row[column]
-                # Проверяем, не является ли значение NaN (пустым)
-                if pd.isna(value):
-                    transaction[column] = None
-                else:
-                    transaction[column] = value
-            transactions.append(transaction)
+        logger_reports.info(f"Успешно загружено {len(dataframe)} транзакций из {excel_file}")
+
+        return dataframe
 
     except FileNotFoundError:
-        logger_reports.error(f"Ошибка файл не найден: вызов с параметром {excel_file}")
-        return transactions
+        logger_reports.error(f"Ошибка: файл не найден: {excel_file}")
+        return pd.DataFrame()
+
     except Exception as e:
-        logger_reports.error(f"Общая категория исключения {e}: вызов с параметром {excel_file}")
-        return transactions
-    logger_reports.info(f"Успешно загружено {len(transactions)} транзакций из {excel_file}")
+        logger_reports.error(f"Ошибка {e}: вызов с параметром {excel_file}")
+        return pd.DataFrame()
 
-    return transactions
 
+def save_report_default(func):
+    """Декоратор для сохранения результата отчета в файл."""
+
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        result = func(*args, **kwargs)
+
+        with open("report.txt", "w", encoding="utf-8") as file:
+            file.write(str(result))
+
+        return result
+
+    return wrapper
+
+
+def save_report_filename(filename="report.txt"):
+    """Декоратор для сохранения результата отчета в заданный."""
+
+    def decorator(func):
+        @wraps(func)
+        def wrapper(*args, **kwargs):
+            result = func(*args, **kwargs)
+
+            with open(filename, "w", encoding="utf-8") as file:
+                file.write(str(result))
+
+            return result
+
+        return wrapper
+
+    return decorator

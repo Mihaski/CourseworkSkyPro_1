@@ -4,17 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8bf9e19b-e595-46de-a5b1-08df0cfc4ffa" name="Changes" comment="initial commit">
-      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/reports.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_utils.py" afterDir="false" />
+    <list default="true" id="8bf9e19b-e595-46de-a5b1-08df0cfc4ffa" name="Changes" comment="функция получения данных из xlsx файла">
       <change beforePath="$PROJECT_DIR$/.idea/courseworkskypro-1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/courseworkskypro-1.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/reports.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/reports.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,102 +35,102 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0003884455983383" />
-      <entry key="MS500" value="1.2165981694306423" />
-      <entry key="S2" value="1.9971248883235138" />
-      <entry key="S5" value="2.7165585324852377" />
-      <entry key="S10" value="3.370676112314998" />
-      <entry key="S30" value="4.294708584832475" />
-      <entry key="S60" value="4.854886253996277" />
-      <entry key="M2" value="5.506569173352692" />
-      <entry key="M5" value="6.240050308620825" />
-      <entry key="M10" value="6.585113396979196" />
-      <entry key="M15" value="6.715086055895686" />
-      <entry key="M30" value="6.925708151930448" />
-      <entry key="H1" value="8.52016809965593" />
-      <entry key="H2" value="14.433476193376412" />
-      <entry key="H4" value="23.15168096053675" />
-      <entry key="D1" value="37.770381472484694" />
-      <entry key="W1" value="41.36196298740997" />
+      <entry key="MS100" value="1.0000000000000002" />
+      <entry key="MS500" value="1.000764074005602" />
+      <entry key="S2" value="1.1662587134305833" />
+      <entry key="S5" value="1.4902248679882881" />
+      <entry key="S10" value="1.7588708015445318" />
+      <entry key="S30" value="2.492766116511986" />
+      <entry key="S60" value="3.2613019229006905" />
+      <entry key="M2" value="5.045629749705145" />
+      <entry key="M5" value="10.564048444452542" />
+      <entry key="M10" value="18.926062775456213" />
+      <entry key="M15" value="25.036846078870468" />
+      <entry key="M30" value="35.14590279384098" />
+      <entry key="H1" value="43.637100793336224" />
+      <entry key="H2" value="53.157227897292465" />
+      <entry key="H4" value="64.24942158830714" />
+      <entry key="D1" value="82.5943570430634" />
+      <entry key="W1" value="87.1811478217601" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.3969679131943804E-80" />
-      <entry key="MS500" value="1.2770805450375072E-16" />
-      <entry key="S2" value="1.0632256538826961E-4" />
-      <entry key="S5" value="0.02653021184396338" />
-      <entry key="S10" value="0.19018610533317917" />
-      <entry key="S30" value="0.9789603595974135" />
-      <entry key="S60" value="1.7452403735060085" />
-      <entry key="M2" value="2.5225824892619038" />
-      <entry key="M5" value="3.281793560241531" />
-      <entry key="M10" value="3.6142814495902336" />
-      <entry key="M15" value="3.736446987829975" />
-      <entry key="M30" value="3.8648859464548933" />
-      <entry key="H1" value="3.9315823995232226" />
-      <entry key="H2" value="3.9655726845573036" />
-      <entry key="H4" value="3.9827312856892285" />
-      <entry key="D1" value="3.9971141975928166" />
-      <entry key="W1" value="3.9995875538700854" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="6.947441776258195E-188" />
+      <entry key="S2" value="1.6235147137761324E-47" />
+      <entry key="S5" value="1.9238999864650242E-19" />
+      <entry key="S10" value="4.3862284327939705E-10" />
+      <entry key="S30" value="7.597961383495177E-4" />
+      <entry key="S60" value="0.02756439983657329" />
+      <entry key="M2" value="0.1660255512377131" />
+      <entry key="M5" value="0.4928096471766674" />
+      <entry key="M10" value="0.8421977880990104" />
+      <entry key="M15" value="1.2227704620304636" />
+      <entry key="M30" value="2.206931836001938" />
+      <entry key="H1" value="3.2393477085843596" />
+      <entry key="H2" value="4.001927537018878" />
+      <entry key="H4" value="4.467321910376079" />
+      <entry key="D1" value="4.906141343301951" />
+      <entry key="W1" value="4.986461565504838" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.973027569289931" />
-      <entry key="MS500" value="1.2040589258652499" />
-      <entry key="S2" value="1.9305554637570699" />
-      <entry key="S5" value="2.682591321479122" />
-      <entry key="S10" value="3.5124206878949638" />
-      <entry key="S30" value="5.2390643815093885" />
-      <entry key="S60" value="6.571905772273956" />
-      <entry key="M2" value="8.00801596803206" />
-      <entry key="M5" value="9.51023300130379" />
-      <entry key="M10" value="10.192853058345507" />
-      <entry key="M15" value="10.446987792530159" />
-      <entry key="M30" value="10.788223594651843" />
-      <entry key="H1" value="12.450538042828754" />
-      <entry key="H2" value="18.39843293192463" />
-      <entry key="H4" value="27.134100263749104" />
-      <entry key="D1" value="41.76744278220589" />
-      <entry key="W1" value="45.361542957023346" />
+      <entry key="MS100" value="0.9460576467255961" />
+      <entry key="MS500" value="0.9897089632209296" />
+      <entry key="S2" value="1.1620556667309072" />
+      <entry key="S5" value="1.4874261528018282" />
+      <entry key="S10" value="1.7570748915151282" />
+      <entry key="S30" value="2.492582697298123" />
+      <entry key="S60" value="3.2856476845482705" />
+      <entry key="M2" value="5.2023822837609695" />
+      <entry key="M5" value="11.045495063919669" />
+      <entry key="M10" value="19.759710773359586" />
+      <entry key="M15" value="26.252807712885307" />
+      <entry key="M30" value="37.34845489101279" />
+      <entry key="H1" value="46.87383545710473" />
+      <entry key="H2" value="57.15770085630228" />
+      <entry key="H4" value="68.71597078544255" />
+      <entry key="D1" value="87.50036220542536" />
+      <entry key="W1" value="92.16758973279349" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3HWiTQrtmdm35nRL5GyvDJxp471" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "feature/prep__wspace",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "python.external.tools.group.settings",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/prep__wspace&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;python.external.tools.group.settings&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "ChangesTree.GroupingKeys": [
-      "directory",
-      "repository"
+  &quot;keyToStringList&quot;: {
+    &quot;ChangesTree.GroupingKeys&quot;: [
+      &quot;directory&quot;,
+      &quot;repository&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\mzabr\PycharmProjects\CourseworkSkyPro_1\src" />
@@ -166,7 +159,23 @@
       <option name="project" value="LOCAL" />
       <updated>1785990400212</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="функция логирования других функций">
+      <option name="closed" value="true" />
+      <created>1786008099754</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1786008099754</updated>
+    </task>
+    <task id="LOCAL-00003" summary="функция получения данных из xlsx файла">
+      <option name="closed" value="true" />
+      <created>1786008126123</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1786008126123</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -185,6 +194,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
+    <MESSAGE value="функция логирования других функций" />
+    <MESSAGE value="функция получения данных из xlsx файла" />
+    <option name="LAST_COMMIT_MESSAGE" value="функция получения данных из xlsx файла" />
   </component>
 </project>
