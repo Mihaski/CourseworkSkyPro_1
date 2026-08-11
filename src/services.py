@@ -16,9 +16,12 @@ def analyze_categories_cashback(data, year, month) -> str:
     data["Дата операции"] = pd.to_datetime(data["Дата операции"],
                                            dayfirst=True)
 
-    data = data.loc[(data["Дата операции"].dt.year == year)
+    data = data[(data["Дата операции"].dt.year == year)
                 & (data["Дата операции"].dt.month == month)]
 
     result = data.groupby("Категория")["Кэшбэк"].sum()
+
+    logger_services.info(f"Успешно отработана функция analyze_categories_cashback сформирован\
+                           json: {json.dumps(result.to_dict(), ensure_ascii=False)}")
 
     return json.dumps(result.to_dict(), ensure_ascii=False)
