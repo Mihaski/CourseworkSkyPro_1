@@ -1,6 +1,6 @@
-import requests
 import os
 
+import requests
 from dotenv import load_dotenv
 
 from utils import setup_logger
@@ -25,12 +25,11 @@ def get_currency_rates(from_currency: str, to_currency: str) -> dict:
 
     response = requests.get(url, params=params).json()
 
-    logger_api.info(f"Успешно отработана функция analyze_categories_cashback сформирован\
-                               json: {json.dumps(result.to_dict(), ensure_ascii=False)}")
+    logger_api.info(f"Успешно получен текущий курс из {from_currency}, {to_currency} = {response[0]["rate"]}")
     return {
         "from_currency": from_currency,
         "to_currency": to_currency,
-        "rate": response["rate"],
+        "rate": response[0]["rate"],
     }
 
 
@@ -42,6 +41,7 @@ API_KEY = os.getenv("EXCHANGE_RATES_DATA_API_KEY")
 
 def get_stock_price(stock: str) -> dict:
     """Возвращает текущую цену акции."""
+    logger_api.info(f"Вызов функции get_stock_price с аргументом: {stock}")
 
     url = "https://www.alphavantage.co/query"
 
@@ -54,6 +54,7 @@ def get_stock_price(stock: str) -> dict:
     response = requests.get(url, params=params)
     data = response.json()
 
+    logger_api.info(f"Успешно получена информация про акцию {stock}: {data}")
     return {
         "stock": data["Global Quote"]["01. symbol"],
         "price": float(data["Global Quote"]["05. price"]),
