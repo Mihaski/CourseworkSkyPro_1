@@ -6,8 +6,8 @@ import pandas as pd
 
 from src.utils import setup_logger
 
-LOG_FILE_NAME = "utils"
-MODULE_NAME = "utils"
+LOG_FILE_NAME = "reports"
+MODULE_NAME = "reports"
 
 logger_reports = setup_logger(MODULE_NAME, LOG_FILE_NAME)
 
