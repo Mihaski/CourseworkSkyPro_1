@@ -3,7 +3,7 @@ import os
 import requests
 from dotenv import load_dotenv
 
-from utils import setup_logger
+from src.utils import setup_logger
 
 LOG_FILE_NAME = "api_currency_stoks"
 MODULE_NAME = "api_currency_stoks"

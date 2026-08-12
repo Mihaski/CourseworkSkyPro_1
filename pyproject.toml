@@ -12,7 +12,8 @@ dependencies = [
     "requests (>=2.34.2,<3.0.0)",
     "dotenv (>=0.9.9,<0.10.0)",
     "python-dotenv (>=1.2.2,<2.0.0)",
-    "openpyxl (>=3.1.5,<4.0.0)"
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "flake8-pyproject (>=1.2.4,<2.0.0)"
 ]
 
 [build-system]
@@ -29,6 +30,14 @@ lint = [
 dev = [
     "pytest (>=9.0.3,<10.0.0)",
     "pytest-cov (>=7.1.0,<8.0.0)"
+]
+
+[tool.flake8]
+max-line-length = 119
+exclude = [
+    ".git",
+    "__pycache__",
+    ".venv"
 ]
 
 [tool.mypy]

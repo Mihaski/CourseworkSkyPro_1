@@ -1,34 +1,33 @@
 import pandas as pd
 
-from reports import (
-    spending_by_category,
-    get_transactions_from_xlsx,
-    save_report_default,
-    save_report_filename,
-)
+from src.reports import get_transactions_from_xlsx, save_report_default, save_report_filename, spending_by_category
 
 
 def test_spending_by_category():
-    data = pd.DataFrame({
-        "Дата операции": pd.to_datetime([
-            "2021-12-20",
-            "2021-11-20",
-            "2021-10-20",
-            "2021-08-20",
-        ]),
-        "Категория": [
-            "Супермаркеты",
-            "Супермаркеты",
-            "Супермаркеты",
-            "Супермаркеты",
-        ],
-        "Сумма операции": [
-            -100.00,
-            -200.00,
-            -300.00,
-            -400.00,
-        ],
-    })
+    data = pd.DataFrame(
+        {
+            "Дата операции": pd.to_datetime(
+                [
+                    "2021-12-20",
+                    "2021-11-20",
+                    "2021-10-20",
+                    "2021-08-20",
+                ]
+            ),
+            "Категория": [
+                "Супермаркеты",
+                "Супермаркеты",
+                "Супермаркеты",
+                "Супермаркеты",
+            ],
+            "Сумма операции": [
+                -100.00,
+                -200.00,
+                -300.00,
+                -400.00,
+            ],
+        }
+    )
 
     result = spending_by_category(
         data,
@@ -45,20 +44,24 @@ def test_spending_by_category():
 
 
 def test_spending_by_category_only_category():
-    data = pd.DataFrame({
-        "Дата операции": pd.to_datetime([
-            "2021-12-20",
-            "2021-12-20",
-        ]),
-        "Категория": [
-            "Супермаркеты",
-            "Ozon",
-        ],
-        "Сумма операции": [
-            -100.00,
-            -500.00,
-        ],
-    })
+    data = pd.DataFrame(
+        {
+            "Дата операции": pd.to_datetime(
+                [
+                    "2021-12-20",
+                    "2021-12-20",
+                ]
+            ),
+            "Категория": [
+                "Супермаркеты",
+                "Ozon",
+            ],
+            "Сумма операции": [
+                -100.00,
+                -500.00,
+            ],
+        }
+    )
 
     result = spending_by_category(
         data,
@@ -71,20 +74,22 @@ def test_spending_by_category_only_category():
 
 
 def test_get_transactions_from_xlsx(tmp_path):
-    data = pd.DataFrame({
-        "Дата операции": [
-            "20.12.2021",
-            "21.12.2021",
-        ],
-        "Категория": [
-            "Супермаркеты",
-            "Ozon",
-        ],
-        "Сумма операции": [
-            -100.00,
-            -200.00,
-        ],
-    })
+    data = pd.DataFrame(
+        {
+            "Дата операции": [
+                "20.12.2021",
+                "21.12.2021",
+            ],
+            "Категория": [
+                "Супермаркеты",
+                "Ozon",
+            ],
+            "Сумма операции": [
+                -100.00,
+                -200.00,
+            ],
+        }
+    )
 
     file_path = tmp_path / "transactions.xlsx"
 
@@ -93,9 +98,7 @@ def test_get_transactions_from_xlsx(tmp_path):
         index=False,
     )
 
-    result = get_transactions_from_xlsx(
-        str(file_path)
-    )
+    result = get_transactions_from_xlsx(str(file_path))
 
     assert not result.empty
     assert len(result) == 2
@@ -103,9 +106,7 @@ def test_get_transactions_from_xlsx(tmp_path):
 
 
 def test_get_transactions_from_xlsx_file_not_found():
-    result = get_transactions_from_xlsx(
-        "file_that_does_not_exist.xlsx"
-    )
+    result = get_transactions_from_xlsx("file_that_does_not_exist.xlsx")
 
     assert result.empty
 
@@ -124,9 +125,7 @@ def test_save_report_default(tmp_path, monkeypatch):
     report_file = tmp_path / "report.txt"
 
     assert report_file.exists()
-    assert report_file.read_text(
-        encoding="utf-8"
-    ) == "Тестовый отчёт"
+    assert report_file.read_text(encoding="utf-8") == "Тестовый отчёт"
 
 
 def test_save_report_filename(tmp_path):
@@ -140,6 +139,4 @@ def test_save_report_filename(tmp_path):
 
     assert result == "Мой отчёт"
     assert report_file.exists()
-    assert report_file.read_text(
-        encoding="utf-8"
-    ) == "Мой отчёт"
+    assert report_file.read_text(encoding="utf-8") == "Мой отчёт"
