@@ -40,7 +40,7 @@ def main_page(date: str, data: pd.DataFrame) -> str:
 
     logger_views.info("Успешно сформирован JSON для главной страницы")
 
-    return json.dumps(result, ensure_ascii=False)
+    return json.dumps(result, ensure_ascii=False, indent=4)
 
 
 def get_stocks_info(stocks: list[str]) -> list[dict]:

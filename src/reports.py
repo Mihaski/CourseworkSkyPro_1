@@ -21,6 +21,14 @@ def spending_by_category(transactions: pd.DataFrame, category: str, date: Option
     Функция возвращает траты по заданной категории за последние три месяца (от переданной даты)."""
     logger_reports.info(f"Вызов функции spending_by_category с аргументом: {transactions}, {category}, {date}")
 
+    # решаем проблему преобразования типов
+    transactions = transactions.copy()
+    transactions["Дата операции"] = pd.to_datetime(
+        transactions["Дата операции"],
+        dayfirst=True,
+        errors="coerce"
+    )
+
     # Если дата не передана — используем текущую дату
     if date is None:
         end_date = pd.Timestamp(datetime.now())
@@ -35,7 +43,7 @@ def spending_by_category(transactions: pd.DataFrame, category: str, date: Option
         (transactions["Категория"] == category)
         & (transactions["Дата операции"] >= start_date)
         & (transactions["Дата операции"] <= end_date)
-    ]
+        ]
 
     return result
 

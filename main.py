@@ -1,9 +1,9 @@
 # This is a sample Python script.
 import pandas as pd
 
-from reports import get_transactions_from_xlsx, spending_by_category
-from services import analyze_categories_cashback
-from views import main_page
+from src.reports import get_transactions_from_xlsx, spending_by_category
+from src.services import analyze_categories_cashback
+from src.views import main_page
 
 
 # Press Shift+F10 to execute it or replace it with your code.
