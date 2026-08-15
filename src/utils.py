@@ -3,7 +3,8 @@ import os
 from pathlib import Path
 
 # каталог логов Как обычно путь относительный был
-LOG_DIR = "C:\\Users\\mzabr\\PycharmProjects\\CourseworkSkyPro_1\\logs"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+LOG_DIR = PROJECT_ROOT / "logs"
 
 # Базовый формат для всех логов
 LOG_FORMAT = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

@@ -32,14 +32,6 @@ dev = [
     "pytest-cov (>=7.1.0,<8.0.0)"
 ]
 
-[tool.flake8]
-max-line-length = 119
-exclude = [
-    ".git",
-    "__pycache__",
-    ".venv"
-]
-
 [tool.mypy]
 no_implicit_optional = true
 warn_return_any = true

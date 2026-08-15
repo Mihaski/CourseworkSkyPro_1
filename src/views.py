@@ -27,7 +27,7 @@ def main_page(date: str, data: pd.DataFrame) -> str:
 
     data = data[(data["Дата операции"] >= start_date) & (data["Дата операции"] <= current_date)]
 
-    with open("user_settings.json", "r", encoding="utf-8") as file:
+    with open("data/user_settings.json", "r", encoding="utf-8") as file:
         settings = json.load(file)
 
     result = {
